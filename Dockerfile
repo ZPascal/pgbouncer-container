@@ -1,12 +1,12 @@
 FROM alpine:3.25
-ARG VERSION=1.26.1
+ARG VERSION=1.26.2
 
 LABEL org.opencontainers.image.title="PgBouncer" \
       org.opencontainers.image.description="Base alpine linux container image & PgBouncer" \
-      org.opencontainers.image.version="1.26.1" \
+      org.opencontainers.image.version="$VERSION" \
       org.opencontainers.image.authors="Pascal Zimmermann <pascal.zimmermann@theiotstudio.com>" \
       lastUpdatedBy="Pascal Zimmermann" \
-      lastUpdatedOn="2026-10-14"
+      lastUpdatedOn="2026-12-15"
 
 ENV PG_ENV_POSTGRESQL_MAX_CLIENT_CONN 10000
 ENV PG_ENV_POSTGRESQL_DEFAULT_POOL_SIZE 400
