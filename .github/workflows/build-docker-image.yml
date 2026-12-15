@@ -16,4 +16,4 @@ jobs:
     - uses: actions/checkout@v7
     
     - name: Build the Docker image
-      run: docker build . --file Dockerfile --tag pgbouncer-container:$(cat ./Dockerfile | grep -Po 'version="\K.*?(?=")')-$(date +%s)
+      run: docker build . --file Dockerfile --tag pgbouncer-container:$(cat ./Dockerfile | grep -Po '^ARG VERSION=\K.*')-$(date +%s)
