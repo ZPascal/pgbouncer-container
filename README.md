@@ -5,8 +5,8 @@
 - https://github.com/mbentley/dockerfiles
 
 ## Used versions
-- [alpine:3.24](https://hub.docker.com/_/alpine)
-- [pgBouncer 1.26.1](https://github.com/pgbouncer/pgbouncer/releases/tag/pgbouncer_1_26_1)
+- [alpine:3.25](https://hub.docker.com/_/alpine)
+- [pgBouncer 1.26.2](https://github.com/pgbouncer/pgbouncer/releases/tag/pgbouncer_1_26_2)
 
 ## Supported setup parameter
 | Env variable | Default value | Example value | Required |
